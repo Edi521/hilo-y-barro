@@ -37,7 +37,7 @@ const productos = [
     id: "bolsa-tejida",
     categoria: "bolsas",
     nombre: "Bolsa tejida",
-    imagen: "bolsa-bordada.png",
+    imagen: "Bolsa-bordada.png",
     origen: "",
     tono: "teal",
   },
