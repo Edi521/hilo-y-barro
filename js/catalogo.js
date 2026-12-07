@@ -71,7 +71,7 @@ const destacados = [
     titulo: "Bolsas tejidas al mayoreo",
     texto:
       "Pide una cotización desde seis piezas del mismo tipo y consulta los colores disponibles.",
-    imagen: "bolsa-bordada.png",
+    imagen: "Bolsa-bordada.png",
     enlace: "#mayoreo",
     cta: "Ver mayoreo",
   },
